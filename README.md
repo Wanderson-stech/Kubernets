@@ -56,8 +56,6 @@ docker push fwsmiranda/ws-nginx:1.0
 docker push fwsmiranda/ws-apache:1.0
 3. Aplicar manifestos no Kubernetes
 bash
-Copiar
-Editar
 kubectl apply -f k8s/nodeport-e-ingress.yaml
 4. Acesso aos serviços
 NodePort:
